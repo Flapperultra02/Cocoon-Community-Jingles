@@ -4112,6 +4112,11 @@
             "regex": "(?:final[^a-z0-9]+fantasy[^a-z0-9]+tactics[^a-z0-9]+advance$|final[^a-z0-9]+fantasy[^a-z0-9]+tactics[^a-z0-9]+advance[^a-z0-9]+flapperultra$|gba[^a-z0-9]+final[^a-z0-9]+fantasy[^a-z0-9]+tactics[^a-z0-9]+advance$|gba[^a-z0-9]+final[^a-z0-9]+fantasy[^a-z0-9]+tactics[^a-z0-9]+advance[^a-z0-9]+flapperultra$)"
         },
         {
+            "game": "Final Fantasy V Advance",
+            "file": "jingles/gba/somecallmesean/Final Fantasy V Advance (somecallmesean).ogg",
+            "regex": "(?:final[^a-z0-9]+fantasy[^a-z0-9]+(?:v|5)[^a-z0-9]+advance$|final[^a-z0-9]+fantasy[^a-z0-9]+(?:v|5)[^a-z0-9]+advance[^a-z0-9]+somecallmesean$|gba[^a-z0-9]+final[^a-z0-9]+fantasy[^a-z0-9]+(?:v|5)[^a-z0-9]+advance$|gba[^a-z0-9]+final[^a-z0-9]+fantasy[^a-z0-9]+(?:v|5)[^a-z0-9]+advance[^a-z0-9]+somecallmesean$)"
+        },
+        {
             "game": "Finding Nemo",
             "file": "jingles/gba/SJH/Finding Nemo (V1) (SJH).mp3",
             "regex": "(?:finding[^a-z0-9]+nemo$|finding[^a-z0-9]+nemo[^a-z0-9]+v1$|finding[^a-z0-9]+nemo[^a-z0-9]+sjh$|gba[^a-z0-9]+finding[^a-z0-9]+nemo$|gba[^a-z0-9]+finding[^a-z0-9]+nemo[^a-z0-9]+v1$|gba[^a-z0-9]+finding[^a-z0-9]+nemo[^a-z0-9]+sjh$)"
