@@ -9757,6 +9757,11 @@
             "regex": "(?:urban[^a-z0-9]+champion$|urban[^a-z0-9]+champion[^a-z0-9]+flapperultra$|nes[^a-z0-9]+urban[^a-z0-9]+champion$|nes[^a-z0-9]+urban[^a-z0-9]+champion[^a-z0-9]+flapperultra$)"
         },
         {
+            "game": "Warios Woods",
+            "file": "jingles/nes/somecallmesean/Warios Woods (somecallmesean).ogg",
+            "regex": "(?:warios[^a-z0-9]+woods$|warios[^a-z0-9]+woods[^a-z0-9]+somecallmesean$|nes[^a-z0-9]+warios[^a-z0-9]+woods$|nes[^a-z0-9]+warios[^a-z0-9]+woods[^a-z0-9]+somecallmesean$)"
+        },
+        {
             "game": "Willow",
             "file": "jingles/nes/flapperultra/Willow (flapperultra).ogg",
             "regex": "(?:willow$|willow[^a-z0-9]+flapperultra$|nes[^a-z0-9]+willow$|nes[^a-z0-9]+willow[^a-z0-9]+flapperultra$)"
