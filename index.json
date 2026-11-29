@@ -4057,6 +4057,11 @@
             "regex": "(?:dokapon[^a-z0-9]+monster[^a-z0-9]+hunter$|dokapon[^a-z0-9]+monster[^a-z0-9]+hunter[^a-z0-9]+cirnowaifu$|gba[^a-z0-9]+dokapon[^a-z0-9]+monster[^a-z0-9]+hunter$|gba[^a-z0-9]+dokapon[^a-z0-9]+monster[^a-z0-9]+hunter[^a-z0-9]+cirnowaifu$)"
         },
         {
+            "game": "Dr. Mario & Puzzle League",
+            "file": "jingles/gba/somecallmesean/Dr. Mario & Puzzle League (somecallmesean).ogg",
+            "regex": "(?:dr[^a-z0-9]+mario[^a-z0-9]+puzzle[^a-z0-9]+league$|dr[^a-z0-9]+mario[^a-z0-9]+puzzle[^a-z0-9]+league[^a-z0-9]+somecallmesean$|gba[^a-z0-9]+dr[^a-z0-9]+mario[^a-z0-9]+puzzle[^a-z0-9]+league$|gba[^a-z0-9]+dr[^a-z0-9]+mario[^a-z0-9]+puzzle[^a-z0-9]+league[^a-z0-9]+somecallmesean$)"
+        },
+        {
             "game": "Dragon Ball Z - Buu's Fury",
             "file": "jingles/gba/Tsuukasa-R/Dragon Ball Z - Buu's Fury (Tsuukasa-R).ogg",
             "regex": "(?:dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+buu[^a-z0-9]+s[^a-z0-9]+fury$|dragon[^a-z0-9]+ball[^a-z0-9]+z$|dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+buu[^a-z0-9]+s[^a-z0-9]+fury[^a-z0-9]+tsuukasa[^a-z0-9]+r$|dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+tsuukasa[^a-z0-9]+r$|gba[^a-z0-9]+dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+buu[^a-z0-9]+s[^a-z0-9]+fury$|gba[^a-z0-9]+dragon[^a-z0-9]+ball[^a-z0-9]+z$|gba[^a-z0-9]+dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+buu[^a-z0-9]+s[^a-z0-9]+fury[^a-z0-9]+tsuukasa[^a-z0-9]+r$|gba[^a-z0-9]+dragon[^a-z0-9]+ball[^a-z0-9]+z[^a-z0-9]+tsuukasa[^a-z0-9]+r$)"
