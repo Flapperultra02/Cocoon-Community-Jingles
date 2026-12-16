@@ -835,6 +835,11 @@
         },
         {
             "game": "Luigi's Mansion Dark Moon",
+            "file": "jingles/3ds/CrimsonØverlord/Luigi's Mansion Dark Moon (Crimson Øverlord).ogg",
+            "regex": "(?:luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+crimson[^a-z0-9]+verlord$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+crimson[^a-z0-9]+verlord$|luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+crimson[^a-z0-9]+verlord$)"
+        },
+        {
+            "game": "Luigi's Mansion Dark Moon",
             "file": "jingles/3ds/EatsDirt/Luigi's Mansion Dark Moon (EatsDirt).ogg",
             "regex": "(?:luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+eatsdirt$|luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+eatsdirt$|luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+s[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$|3ds[^a-z0-9]+luigi[^a-z0-9]+mansion[^a-z0-9]+(?:2|ii)[^a-z0-9]+dark[^a-z0-9]+moon[^a-z0-9]+eatsdirt$)"
         },
@@ -9959,6 +9964,11 @@
             "regex": "(?:asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)$|asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)[^a-z0-9]+short[^a-z0-9]+jingle[^a-z0-9]+vers$|asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)[^a-z0-9]+techv01$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)[^a-z0-9]+short[^a-z0-9]+jingle[^a-z0-9]+vers$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+asterix[^a-z0-9]+and[^a-z0-9]+obelix[^a-z0-9]+xxl[^a-z0-9]+(?:2|ii)[^a-z0-9]+techv01$)"
         },
         {
+            "game": "ATLYSS",
+            "file": "jingles/pc steam & multiplat/frozenreflex/ATLYSS (frozenreflex).ogg",
+            "regex": "(?:atlyss$|atlyss[^a-z0-9]+frozenreflex$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atlyss$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atlyss[^a-z0-9]+frozenreflex$)"
+        },
+        {
             "game": "Atomic Exile",
             "file": "jingles/pc steam & multiplat/BennyTheFirstHunter/Atomic Exile (BennyTheFirstHunter).ogg",
             "regex": "(?:atomic[^a-z0-9]+exile$|atomic[^a-z0-9]+exile[^a-z0-9]+bennythefirsthunter$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atomic[^a-z0-9]+exile$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atomic[^a-z0-9]+exile[^a-z0-9]+bennythefirsthunter$)"
@@ -9969,6 +9979,11 @@
             "regex": "(?:atomicrops$|atomicrops[^a-z0-9]+tsuukasa[^a-z0-9]+r$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atomicrops$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+atomicrops[^a-z0-9]+tsuukasa[^a-z0-9]+r$)"
         },
         {
+            "game": "Baba Is You",
+            "file": "jingles/pc steam & multiplat/frozenreflex/Baba Is You (frozenreflex).ogg",
+            "regex": "(?:baba[^a-z0-9]+is[^a-z0-9]+you$|baba[^a-z0-9]+is[^a-z0-9]+you[^a-z0-9]+frozenreflex$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+baba[^a-z0-9]+is[^a-z0-9]+you$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+baba[^a-z0-9]+is[^a-z0-9]+you[^a-z0-9]+frozenreflex$)"
+        },
+        {
             "game": "Bakeru",
             "file": "jingles/pc steam & multiplat/Tsuukasa-R/Bakeru (Tsuukasa-R).ogg",
             "regex": "(?:bakeru$|bakeru[^a-z0-9]+tsuukasa[^a-z0-9]+r$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+bakeru$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+bakeru[^a-z0-9]+tsuukasa[^a-z0-9]+r$)"
@@ -9977,6 +9992,11 @@
             "game": "Bakugan Battle Brawlers",
             "file": "jingles/pc steam & multiplat/DJ Ki-sikil/Bakugan Battle Brawlers (DJ Ki-sikil).ogg",
             "regex": "(?:bakugan[^a-z0-9]+battle[^a-z0-9]+brawlers$|bakugan[^a-z0-9]+battle[^a-z0-9]+brawlers[^a-z0-9]+dj[^a-z0-9]+ki[^a-z0-9]+sikil$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+bakugan[^a-z0-9]+battle[^a-z0-9]+brawlers$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+bakugan[^a-z0-9]+battle[^a-z0-9]+brawlers[^a-z0-9]+dj[^a-z0-9]+ki[^a-z0-9]+sikil$)"
+        },
+        {
+            "game": "Balatro",
+            "file": "jingles/pc steam & multiplat/CrimsonØverlord/Balatro (Crimson Øverlord).ogg",
+            "regex": "(?:balatro$|balatro[^a-z0-9]+crimson[^a-z0-9]+verlord$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+balatro$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+balatro[^a-z0-9]+crimson[^a-z0-9]+verlord$)"
         },
         {
             "game": "Balatro",
@@ -13447,6 +13467,11 @@
             "game": "VVVVVV",
             "file": "jingles/pc steam & multiplat/Felipne87r/VVVVVV (Felipne87r).ogg",
             "regex": "(?:vvvvvv$|vvvvvv[^a-z0-9]+felipne87r$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+vvvvvv$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+vvvvvv[^a-z0-9]+felipne87r$)"
+        },
+        {
+            "game": "Warframe",
+            "file": "jingles/pc steam & multiplat/frozenreflex/Warframe (frozenreflex).ogg",
+            "regex": "(?:warframe$|warframe[^a-z0-9]+frozenreflex$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+warframe$|pc[^a-z0-9]+steam[^a-z0-9]+multiplat[^a-z0-9]+warframe[^a-z0-9]+frozenreflex$)"
         },
         {
             "game": "Warhammer 40,000 - Boltgun",
